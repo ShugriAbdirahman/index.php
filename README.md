@@ -1,2 +1,4 @@
-# index.php
-My First Laravel Project
+php
+<?php
+echo "Hello World";
+?>
